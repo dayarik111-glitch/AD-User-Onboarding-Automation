@@ -181,11 +181,9 @@ All users are successfully moved into the Employees Organizational Unit after re
 
 Potential future improvements include:
 
-* Automated email notifications
 * Logging and audit reporting
 * Department-based security group assignment
 * CSV-based bulk onboarding
-* Integration with HR onboarding systems
 * Automated account validation and error handling
 
 ---
